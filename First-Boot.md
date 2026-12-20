@@ -1,5 +1,7 @@
-### osos.fw and rsrc.fw are already included in firmware/, but you must supply your own 1 MB boot ROM dump from an iPod nano 1st generation (tested with the 4 GB model).
+osos.fw and rsrc.fw are already included in firmware/, but you must supply your own 1 MB boot ROM dump from an iPod nano 1st generation (tested with the 4 GB model).
+
 # Run 'pip install pygame unicorn' before starting!
+
 ## Getting your rom
 
 Install Rockbox on your iPod nano 1st generation.
