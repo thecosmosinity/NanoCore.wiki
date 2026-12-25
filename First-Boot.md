@@ -1,4 +1,4 @@
-osos.fw and rsrc.fw are already included in firmware/, but you must supply your own 1 MB boot ROM dump from an iPod nano 1st generation (tested with the 4 GB model).
+you need to supply all files (osos.fw, rsrc.fw) post release v3.0.0! see [Getting your ROM](https://github.com/thecosmosinity/NanoCore/wiki/First-Boot#getting-your-rom) for ROM and [Getting your Firmware](https://github.com/thecosmosinity/NanoCore/wiki/Getting-Firmware-(not-included-post-3.0.0))
 
 # Run 'pip install pygame unicorn' before starting!
 
