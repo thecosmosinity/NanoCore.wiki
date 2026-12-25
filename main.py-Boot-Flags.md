@@ -55,7 +55,7 @@ NanoCore is invoked via `python3 main.py [OPTIONS]` and supports configuring fir
 
 | Flag | Values / Type | Default | Description |
 | :--- | :--- | :--- | :--- |
-| `--usb` | Flag | Off | "Plug in" a pretend USB cable: exports the iPod over USB/IP so iTunes can sync it. |
+| `--usb-host ADDRESS` | Address the USB/IP server listens on. Default: `127.0.0.1` (this computer only). |
 | `--usb-port` | `INT` | `3240` | TCP port used for USB/IP. |
 | `--usb-seed` | `STRING` | `nanocore` | Seed used to generate the fake serial number / FireWire GUID. Keep this stable so the host recognizes the same iPod. |
 | `--usb-verbose` | Flag | Off | Log every USB control request and SCSI command sent by the host (useful for diagnosing where iTunes stops). |
