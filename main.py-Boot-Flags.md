@@ -69,7 +69,8 @@ NanoCore is invoked via `python3 main.py [OPTIONS]` and supports configuring fir
 | Flag | Values / Type | Default | Description |
 | :--- | :--- | :--- | :--- |
 | `--logs` | `PATH` | `logs` | Directory where tracer files are written. |
-| `--no-trace` | Flag | Off | Disable the tracer entirely. |
+| `--no-trace` | Flag | On | Disable the tracer entirely. |
+| `--trace-all` | Flag | Off | Trace all arguments (cpu, mmio, etc) |
 | `--trace-cpu` | Flag | Off | Also record kernel basic blocks (significantly slower). |
 | `--verbose` | Flag | Off | Print ATA drive commands to stdout as they happen. |
 | `--debug` | Flag | Off | Enable debug mode: shows wheel hit-zone overlay and live state panel, and prints/traces wheel and button events to `logs/wheel.log`. |
