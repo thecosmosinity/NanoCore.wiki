@@ -18,7 +18,7 @@
 ## Requirements
 - Python 3.x (tested on CPython 3.14)
 - `unicorn`
-- `pygame` (not required for `--headless` mode)
+- `pygame` or `pygame-ce` (not required for `--headless` mode)
 
 ## Quick Start
 ```bash
